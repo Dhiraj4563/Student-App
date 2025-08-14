@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Profile - Learning Platform</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/profile.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <img src="images/logo.jpg" alt="Logo" class="logo" />
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="report.html">My Report</a>
+        <a href="training.html">My Training</a>
+      </nav>
+    </div>
+    <div class="nav-right">
+      <input id="searchProfile" placeholder="Search..." />
+      <img src="images/profile.jpg" class="profile-icon" />
+    </div>
+  </header>
+
+  <main class="container profile-page">
+    <div class="profile-card">
+      <img id="userAvatar" src="images/profile.jpg" alt="Profile" class="profile-large" />
+      <h2 id="userName">John Doe</h2>
+      <p id="userEmail">john@example.com</p>
+      <div class="profile-stats">
+        <div><strong id="pCompleted">0</strong><span>Completed</span></div>
+        <div><strong id="pTime">0m</strong><span>Time Spent</span></div>
+        <div><strong id="pAvg">0%</strong><span>Avg Score</span></div>
+      </div>
+      <button id="editProfile" class="btn">Edit Profile</button>
+      <button id="logout2" class="btn outline">Logout</button>
+    </div>
+  </main>
+
+  <!-- Edit Profile Modal -->
+  <div id="editModal" class="modal hide">
+    <div class="modal-content">
+      <h3>Edit Profile</h3>
+      <label>Name: <input type="text" id="editName"></label>
+      <label>Email: <input type="email" id="editEmail"></label>
+      <label>Avatar URL: <input type="text" id="editAvatar"></label>
+      <div class="modal-actions">
+        <button id="saveProfile" class="btn">Save</button>
+        <button id="cancelEdit" class="btn outline">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

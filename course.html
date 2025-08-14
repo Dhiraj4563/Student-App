@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Course - Learning Platform</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="course.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-left">
+      <img src="images/logo.jpg" alt="Logo" class="logo" />
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="report.html">My Report</a>
+        <a href="training.html">My Training</a>
+      </nav>
+    </div>
+    <div class="nav-right">
+      <input id="searchCourse" placeholder="Search..." />
+      <img src="images/profile.jpg" class="profile-icon" />
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container course-page">
+    <a href="index.html" class="back">← Back to Courses</a>
+
+    <div class="course-header">
+      <img id="courseImg" src="images/course1.jpg" alt="Course" />
+      <div class="course-meta">
+        <h1 id="courseTitle">HTML Basics</h1>
+        <p id="courseDesc">Learn the building blocks of web pages with HTML, including tags, elements, and structure.</p>
+        <p><strong>Duration:</strong> <span id="courseDuration">45</span> minutes</p>
+        <div class="course-actions">
+          <button id="startBtn" class="btn">Start Course</button>
+          <button id="markDoneBtn" class="btn outline" disabled>Mark as Done</button>
+          <button id="quizBtn" class="btn" disabled>Take Quiz</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Course Content -->
+    <section id="courseContent" class="course-content">
+      <h2>Content</h2>
+      <p>In this course, you’ll learn about HTML elements, attributes, and page structure. We’ll cover headings, paragraphs, links, images, lists, and semantic HTML.</p>
+      <div id="timer">⏱ Time spent: <span id="timerValue">0</span> sec</div>
+    </section>
+
+    <!-- Quiz -->
+    <section id="quizSection" class="quiz hide">
+      <h2>Quiz</h2>
+      <div id="quizContainer"></div>
+      <button id="submitQuiz" class="btn">Submit Quiz</button>
+      <div id="quizResult" class="quiz-result"></div>
+    </section>
+  </main>
+
+  <script src="course.js"></script>
+</body>
+</html>

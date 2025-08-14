@@ -1,0 +1,53 @@
+.course-page .back {
+  display: inline-block;
+  margin-bottom: 1rem;
+  text-decoration: none;
+  color: #3b82f6;
+}
+.course-header {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+.course-header img {
+  width: 300px;
+  border-radius: 8px;
+}
+.course-meta {
+  flex: 1;
+}
+.course-actions {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.course-content {
+  margin-top: 2rem;
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+}
+.quiz {
+  margin-top: 2rem;
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+}
+.quiz-result {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+@media (max-width: 768px) {
+  .course-header {
+    flex-direction: column;
+    align-items: center;
+  }
+  .course-header img {
+    width: 100%;
+  }
+}

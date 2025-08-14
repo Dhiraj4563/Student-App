@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Report - Learning Platform</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/report.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <img src="images/logo.jpg" alt="Logo" class="logo" />
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="report.html" class="active">My Report</a>
+        <a href="training.html">My Training</a>
+      </nav>
+    </div>
+
+    <div class="nav-right">
+      <input id="searchReport" placeholder="Search report..." />
+      <img id="navAvatar" src="images/profile.jpg" class="profile-icon" />
+    </div>
+  </header>
+
+  <main class="container report-page">
+    <h1>My Report</h1>
+
+    <section class="report-summary">
+      <div class="card">
+        <h3>Total Courses</h3>
+        <p id="rTotal">0</p>
+      </div>
+      <div class="card">
+        <h3>Completed</h3>
+        <p id="rCompleted">0</p>
+      </div>
+      <div class="card">
+        <h3>Avg Quiz Score</h3>
+        <p id="rAvgScore">0%</p>
+      </div>
+    </section>
+
+    <section class="report-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Course</th>
+            <th>Completed On</th>
+            <th>Time Spent (m)</th>
+            <th>Quiz Score</th>
+          </tr>
+        </thead>
+        <tbody id="reportBody">
+          <!-- rows injected here -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/report.js"></script>
+</body>
+</html>

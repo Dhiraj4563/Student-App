@@ -1,0 +1,49 @@
+[
+  {
+    "id": "c1",
+    "title": "Intro to HTML",
+    "description": "Basics of HTML, tags, structure and accessibility.",
+    "duration": 30,
+    "image": "images/course1.jpg",
+    "quiz": [
+      {
+        "q": "What does HTML stand for?",
+        "options": ["Hyper Text Markup Language","Home Tool Markup","Hyperlinks Text Markup","None"],
+        "answer": 0
+      },
+      {
+        "q": "Which tag creates a link?",
+        "options": ["<link>","<a>","<href>","<url>"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "title": "CSS Fundamentals",
+    "description": "Selectors, box model, layout and responsive basics.",
+    "duration": 45,
+    "image": "images/course2.jpg",
+    "quiz": [
+      {
+        "q": "What property sets background colour?",
+        "options": ["color","bgcolor","background","background-color"],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "title": "JavaScript Basics",
+    "description": "Variables, functions, DOM manipulation and events.",
+    "duration": 60,
+    "image": "images/course3.jpg",
+    "quiz": [
+      {
+        "q": "How do you declare a variable in JS?",
+        "options": ["var x = 1;","let x = 1;","const x = 1;","All of the above"],
+        "answer": 3
+      }
+    ]
+  }
+]

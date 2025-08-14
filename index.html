@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Learning Platform - My Courses</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/courses.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header id="siteHeader" class="navbar">
+    <div class="nav-left">
+      <img src="images/logo.jpg" alt="Platform Logo" class="logo" id="logo" />
+      <button class="hamburger" id="hamburger">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="report.html">My Report</a>
+        <a href="training.html">My Training</a>
+      </nav>
+    </div>
+
+    <div class="nav-center">
+      <input id="searchInput" type="search" placeholder="Search courses..." />
+    </div>
+
+    <div class="nav-right">
+      <div class="indicator">
+        <small id="completedCount">0</small>/<small id="totalCount">0</small> Courses
+      </div>
+      <div class="indicator">
+        <small id="timeSpent">0m</small> / <small id="totalDuration">0m</small>
+      </div>
+      <img src="images/profile.jpg" alt="Profile" id="profileIcon" class="profile-icon" />
+      <button id="logoutBtn" class="btn small">Logout</button>
+      <button id="darkToggle" class="btn small">Dark</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Top Panels -->
+    <section class="top-panel">
+      <!-- Progress -->
+      <div class="panel">
+        <h3>Progress</h3>
+        <div class="progress-bar">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+        <div class="progress-text"><span id="progressText">0%</span> complete</div>
+      </div>
+
+      <!-- Timeline -->
+      <div class="panel">
+        <h3>Event Timeline</h3>
+        <div id="timeline" class="timeline">
+          <div class="timeline-item">No events yet</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses -->
+    <section class="courses-grid" id="coursesGrid">
+      <!-- Filled dynamically by courses.js -->
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Learning Platform</p>
+  </footer>
+
+  <script>
+    // Dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile nav toggle
+    document.getElementById('hamburger').addEventListener('click', () => {
+      document.getElementById('navLinks').classList.toggle('show');
+    });
+  </script>
+
+  <script src="js/main.js"></script>
+  <script src="js/courses.js"></script>
+</body>
+</html>
